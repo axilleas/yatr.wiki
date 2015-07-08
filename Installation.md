@@ -11,3 +11,5 @@ For contributions see the [[Contributing]] guide.
 # Alternative methods
 
 Here are some alternaive installation methods.
+
+# Oh! How you're doin' ?
