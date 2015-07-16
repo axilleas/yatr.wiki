@@ -5,5 +5,3 @@ Welcome to the yatr wiki!
 [[link to|Home#three]]
 
 # two
-
-# three
